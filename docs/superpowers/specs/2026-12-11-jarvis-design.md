@@ -27,7 +27,7 @@ Multi-user, mobile app, smart-home control, running when the PC is off.
 3. **Custom staged build (chosen by Zaid).**
 
 ## Decisions (my calls, correctable)
-1. **Brain:** Claude API. Default to the cheapest model (Haiku) for routine tasks; escalate to Sonnet only for hard ones. Prompt caching and short conversation history to cut tokens. Monthly spend cap set in the API console (e.g. US$10) so no surprise bills.
+1. **Brain:** Claude API. Default to the cheapest model (Haiku) for routine tasks; escalate to Sonnet only for hard ones. Short conversation history and trimmed tool results to cut tokens (prompt caching only helps above a minimum prompt size, so not relied on). Monthly spend cap set in the API console (e.g. US$10) so no surprise bills.
 2. **Voice (Stage 2) runs locally and free:** local speech-to-text (Whisper) and Windows built-in text-to-speech. Only the text goes to Claude, so voice adds no tokens.
 3. **Cheap-first routing:** simple things (time, open an app, "remind me at 5") are handled by plain code with zero tokens; Claude is only called when thinking is needed.
 4. **Tools:** Gmail, Google Calendar, local files (restricted to folders Zaid lists). Start read-only; write actions added one by one.
@@ -36,7 +36,7 @@ Multi-user, mobile app, smart-home control, running when the PC is off.
 7. **Where code lives:** this repo (Zaid-1), folder `jarvis/`.
 
 ## Left to the builder
-Library choices, file layout, wake-word engine, Google auth flow, tests.
+Library choices, file layout, wake-word engine, Google auth flow (note: 'Testing' mode tokens expire in 7 days; see Stage 1 plan), tests.
 
 ## Stages and done-criteria
 - Stage 1 done: Zaid asks "what's urgent in my inbox today?" and "what's on tomorrow?" and gets correct answers; a draft reply needs his approval before sending.

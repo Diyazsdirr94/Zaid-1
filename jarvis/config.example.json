@@ -1,0 +1,14 @@
+{
+  "model": "claude-haiku-5-5",
+  "escalation_model": "claude-sonnet-5-5",
+  "max_tokens": 600,
+  "history_turns": 6,
+  "max_tool_rounds": 5,
+  "timezone": "Asia/Kuching",
+  "allowed_folders": ["C:\\Jarvis\\workspace"],
+  "allowed_apps": {"notepad": "notepad.exe", "chrome": "chrome.exe"},
+  "email": {"max_results": 10, "body_chars": 1500},
+  "price_per_million_tokens_usd": {"input": null, "output": null},
+  "price_note": "Fill input/output from Anthropic's official pricing page for the chosen model. Left empty on purpose: tokens are always logged, dollars only when prices are set.",
+  "data_dir": "C:\\Jarvis\\data"
+}

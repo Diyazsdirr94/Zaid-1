@@ -40,3 +40,8 @@ Stack (builder's calls): Python 3.12, `anthropic`, `google-api-python-client`, `
 
 ## Needs from Zaid
 Connect the PC when we reach Task 1; approve the monthly cap amount; click through Google sign-in.
+
+## Status (2026-12-11)
+- Tasks 2-9 built and tested (20 tests pass, here and on Zaid's PC at C:\Jarvis\repo\jarvis). Live smoke test on the PC: "what time is it" answered with 0 tokens; request without the page token rejected (403).
+- Not yet done: Task 1 remainder (API key + Google JSON, need Zaid's logins/funds), Task 10 (desktop shortcut / start on login), live Claude test, Google sign-in test.
+- Known gaps: confirm dialog UI is not built because Stage 1 has no write tools (the code-level gate is tested). Token prices left empty on purpose until set from Anthropic's pricing page. Repo is public: never commit config.json, secrets or keys (.gitignore covers them).
